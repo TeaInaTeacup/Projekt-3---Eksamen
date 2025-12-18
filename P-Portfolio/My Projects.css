@@ -14,6 +14,7 @@ nav {
   flex-direction: row-reverse;
 }
 
+
 /* Menu */
 nav ul {
   list-style: none;
@@ -48,8 +49,6 @@ nav ul li a:hover {
   object-fit: cover;
   padding: 10px;
 }
-
-
 
 h1{
   font-size: x-large;
@@ -177,8 +176,6 @@ p{
 }
 
 
-
-
 /* Footer */
 footer {
   position: fixed;
@@ -189,4 +186,83 @@ footer {
   color: white;
   font-size: 1.2rem;
   text-align: center;
+}
+
+/* ===== RESPONSIVE / MOBILE ===== */
+@media (max-width: 768px) {
+  /* Body */
+  body {
+    font-size: 14px;
+  }
+
+  /* Navigation */
+  nav {
+    padding: 5px 10px;
+  }
+
+  nav ul li a {
+    padding: 10px 12px;
+    font-size: 1rem;
+  }
+
+  .avatar1 img {
+    width: 70px;
+    height: 70px;
+  }
+
+  /* Headings */
+  h1 {
+    font-size: 1.5rem;
+    margin: 10px auto;
+    text-align: center;
+  }
+
+  /* Paragraphs */
+  p,
+  .about-text,
+  .text5,
+  .text6 {
+    font-size: 0.95rem;
+    line-height: 1.4;
+    margin: 10px auto;  /* center with auto margins */
+    text-align: center; /* center text */
+  }
+
+  /* Photograph section */
+  .photograph-section {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin: 30px auto;
+    padding: 10px;
+  }
+
+  .section-image,
+  .animate-box {
+    max-width: 90%;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  /* Animate boxes */
+  .animate-box .box1,
+  .animate-box .box2 {
+    width: 70px;
+    height: 70px;
+  }
+
+  /* Romeo image */
+  .section-image.romeo-img {
+    width: 80%;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+  }
+
+  /* Footer */
+  footer {
+    font-size: 1rem;
+    padding: 6px 8px;
+  }
 }

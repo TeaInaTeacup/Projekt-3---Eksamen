@@ -100,3 +100,59 @@ footer {
   font-size: 1.2rem;
   text-align: center;
 }
+
+/* ===== RESPONSIVE / MOBILE ===== */
+@media (max-width: 768px) {
+  /* Body font scaling */
+  body {
+    font-size: 14px;
+  }
+
+  /* Headings */
+  h1, h2 {
+    font-size: 1.5rem;
+    margin: 10px 15px;
+  }
+
+  /* Paragraphs */
+  p {
+    font-size: 1rem;
+    margin: 10px 15px;
+    line-height: 1.4;
+  }
+
+  /* Navigation */
+  nav {
+    padding: 5px 10px;
+  }
+
+  nav ul li a {
+    padding: 10px 12px;
+    font-size: 1rem;
+  }
+
+  .avatar1 img {
+    width: 70px;
+    height: 70px;
+  }
+
+  /* Skills icons */
+  .skills-icons {
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    margin-bottom: 60px; /* added more space under the tools */
+  }
+
+  .skills-icons img {
+    width: 35px;
+    height: auto;
+  }
+
+  /* Footer */
+  footer {
+    font-size: 1rem;
+    padding: 6px 8px;
+  }
+}
