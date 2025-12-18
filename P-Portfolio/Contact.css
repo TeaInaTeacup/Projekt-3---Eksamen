@@ -1,0 +1,142 @@
+/* Global Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Comfortaa", sans-serif;
+}
+
+
+/* Navigation */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #406d43;
+  flex-direction: row-reverse;
+}
+
+/* Menu */
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+nav ul li a {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: underline;
+  font-size: 1.1rem;
+}
+
+nav ul li a:hover {
+  background-color: #1b3d29;
+}
+
+/* Logo */
+.avatar1 {
+  display: flex;
+  align-items: center;
+  margin-left: 16px;
+}
+
+.avatar1 img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  padding: 10px;
+}
+
+
+/* Headings & Text */
+h1 {
+  font-size: x-large;
+  display: flex;
+  justify-content: center;
+  font-family: "Comfortaa", sans-serif;
+  font-weight: 600;
+}
+
+p {
+  font-size: large;
+  display: flex;
+  justify-content: center;
+  font-family: "Comfortaa", sans-serif;
+  font-weight: 400;
+  margin: 10px 200px;
+}
+
+/* Divider Image */
+section img {
+  display: block;
+  max-width: 68%;
+  height: auto;
+  margin: 20px auto; /* slightly reduced */
+}
+
+/* Contact Info Box */
+.container1 {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0; /* controls space above & below box */
+}
+
+.box {
+  border: 2px solid #333;
+  padding: 16px 24px; /* fixed */
+  border-radius: 6px;
+}
+
+/* tighter spacing only inside box */
+.box p {
+  margin: 6px 0;
+}
+
+/* Contact Form */
+.container {
+  max-width: 500px;
+  margin: 20px auto 80px; /* reduced top space */
+  padding: 20px;
+  border-radius: 5px;
+  background-color: rgb(233, 215, 180);
+}
+
+input[type="text"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+input[type="submit"] {
+  background-color: #2c6142;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #1a3c1c;
+}
+
+/* Footer */
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #406d43;
+  padding: 8px 12px;
+  color: white;
+  font-size: 1.2rem;
+  text-align: center;
+}
